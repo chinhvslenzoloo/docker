@@ -17,7 +17,27 @@ npx prisma generate
 # 5. Сервер ажиллуулах
 npm run dev
 ```
-
+as.,dbwshjdfv  sdxpofop sdm,fv swdkjvf bpoliwseb jkhf wel;nf,we fc
+]wemnflkw ekjmlfwe []
+ fwnme.,fg \]erg 
+ '4ret
+ h rt
+ hrt 
+  yury
+  uhj
+  546 
+  u65 yub
+  56 
+  yu564
+   u
+   456
+   u 
+   564
+   u 546
+   u
+   564u
+   546
+   u
 ---
 
 ## API Endpoints
